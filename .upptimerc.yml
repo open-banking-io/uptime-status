@@ -1,5 +1,7 @@
 owner: open-banking-io
 repo: uptime-status
+assignees:
+  - nicolaj-hartmann
 
 sites:
   - name: Website
